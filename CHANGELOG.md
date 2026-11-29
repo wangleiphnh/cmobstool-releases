@@ -6,6 +6,16 @@
 
 <!-- cmobstool-changelog:start -->
 
+## [0.1.38](https://github.com/wangleiphnh/cmobstool-releases/releases/tag/v0.1.38)
+
+发布日期：2026-11-29 21:30（UTC+8）
+
+- 「自动解符文 → 识别参数」的原「最大尝试次数」改为「解谜失败停机次数」。新方案默认 10 次；旧方案保留已保存的值，如需第 10 次停机，请设为 10 后重新开始任务。
+- 累计第 3 次解谜失败起，每次至少等 20 秒再重试，其他动作照常调度。
+- 累计第 6 次解谜失败起，每次按报警设置通知一次；达到停机次数时停止任务并清理按键，不重复发重试通知。
+
+---
+
 ## [0.1.37](https://github.com/wangleiphnh/cmobstool-releases/releases/tag/v0.1.37)
 
 发布日期：2026-11-27 13:24（UTC+8）
