@@ -6,6 +6,16 @@
 
 <!-- cmobstool-changelog:start -->
 
+## [0.1.39](https://github.com/wangleiphnh/cmobstool-releases/releases/tag/v0.1.39)
+
+发布日期：2026-11-29 22:55（UTC+8）
+
+- 主界面新增独立的「立即开始」和「定时开始」按钮。立即开始不限时；定时开始可设置本次运行的分钟数，确认后立即运行。
+- 完整界面和小窗口均显示定时任务的剩余时间。最小化或自动重连不会中断计时，到期自动停止并清理按键。
+- 定时开始可勾选「到期留在黑龙房」。到期后确认进房再停止，不执行退房；使用前需设置游戏内 BOSS 菜单键。
+
+---
+
 ## [0.1.38](https://github.com/wangleiphnh/cmobstool-releases/releases/tag/v0.1.38)
 
 发布日期：2026-11-29 21:30（UTC+8）
