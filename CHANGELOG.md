@@ -6,6 +6,15 @@
 
 <!-- cmobstool-changelog:start -->
 
+## [0.1.41](https://github.com/wangleiphnh/cmobstool-releases/releases/tag/v0.1.41)
+
+发布日期：2026-12-01 10:50（UTC+8）
+
+- 解轮输入方向键后仍未确认成功时，日志会列出三次检查的采集帧，以及符文 Buff、小地图符文和四箭头面板各自的识别结果。
+- 解轮确认失败时，自动在本地 `screenshots/` 保存诊断截图和同名 JSON，优先使用识别检查的原帧。可在日志中查看实际保存路径。
+
+---
+
 ## [0.1.40](https://github.com/wangleiphnh/cmobstool-releases/releases/tag/v0.1.40)
 
 发布日期：2026-11-30 00:55（UTC+8）
