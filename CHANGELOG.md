@@ -6,6 +6,15 @@
 
 <!-- cmobstool-changelog:start -->
 
+## [0.1.43](https://github.com/wangleiphnh/cmobstool-releases/releases/tag/v0.1.43)
+
+发布日期：2026-12-01 21:40（UTC+8）
+
+- HEX 加速器在使用前识别快捷栏中红色或蓝色加速器的数量，读到正数才尝试使用。
+- 首次尝试及三次重试均未见弹窗时，按 0 个处理，输出警告并停止本轮识别和使用。每次重试间隔 10 秒，手动重新开始任务后恢复。
+
+---
+
 ## [0.1.42](https://github.com/wangleiphnh/cmobstool-releases/releases/tag/v0.1.42)
 
 发布日期：2026-12-01 20:17（UTC+8）
