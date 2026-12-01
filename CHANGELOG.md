@@ -6,6 +6,15 @@
 
 <!-- cmobstool-changelog:start -->
 
+## [0.1.42](https://github.com/wangleiphnh/cmobstool-releases/releases/tag/v0.1.42)
+
+发布日期：2026-12-01 20:17（UTC+8）
+
+- 自动解轮第一次未确认四箭头时，会原地补按一次采集键，再用新画面重新识别。两次均未确认时才累计一次解谜失败。
+- 正式版详细日志开启后持续到手动关闭或软件退出。下次启动默认关闭，运行日志页不再显示十分钟倒计时。
+
+---
+
 ## [0.1.41](https://github.com/wangleiphnh/cmobstool-releases/releases/tag/v0.1.41)
 
 发布日期：2026-12-01 10:50（UTC+8）
