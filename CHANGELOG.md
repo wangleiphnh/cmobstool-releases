@@ -6,6 +6,16 @@
 
 <!-- cmobstool-changelog:start -->
 
+## [0.1.44](https://github.com/wangleiphnh/cmobstool-releases/releases/tag/v0.1.44)
+
+发布日期：2026-12-02 23:14（UTC+8）
+
+- 在「识别与报警 → 加速器」中，启动前可开启「手动填写加速器数量」。每次确认使用成功后，面板显示的剩余数量减一，并自动保存到当前方案。重启后载入该方案即可继续使用。
+- 填写或用到 0 时，停止识别和使用加速器，其他任务继续。补货后可修改数量；清空数量或关闭手动填写开关即可恢复快捷栏自动识别。
+- 面板、运行日志和错误提示统一使用「加速器」名称。
+
+---
+
 ## [0.1.43](https://github.com/wangleiphnh/cmobstool-releases/releases/tag/v0.1.43)
 
 发布日期：2026-12-01 21:40（UTC+8）
