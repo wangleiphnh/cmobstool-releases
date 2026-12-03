@@ -6,6 +6,16 @@
 
 <!-- cmobstool-changelog:start -->
 
+## [0.1.45](https://github.com/wangleiphnh/cmobstool-releases/releases/tag/v0.1.45)
+
+发布日期：2026-12-03 13:14（UTC+8）
+
+- 加速器自动数量识别改用 PP-OCRv6 small。先定位快捷栏中的红色或蓝色加速器，再提取白字识别数量。OCR 跟随方案的 CPU／GPU 推理设置，也可继续手动填写剩余数量。
+- 新增「燃烧检测」独立页面，可在该页或「按键与移动」设置烧戒按键。开启后，在游戏画面上部读到低阶段关键词（如「9階段」或「贈送90%」）就点按一次烧戒，随后暂停燃烧检测 30 秒。
+- 「定时技能」列表上方新增「任务启动时按键」，支持单键和按键组，随方案保存。立即开始或定时开始任务后执行一次，留空跳过，自动重连不会重放。
+
+---
+
 ## [0.1.44](https://github.com/wangleiphnh/cmobstool-releases/releases/tag/v0.1.44)
 
 发布日期：2026-12-02 23:14（UTC+8）
