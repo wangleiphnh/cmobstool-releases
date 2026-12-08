@@ -6,6 +6,15 @@
 
 <!-- cmobstool-changelog:start -->
 
+## [0.1.49](https://github.com/wangleiphnh/cmobstool-releases/releases/tag/v0.1.49)
+
+发布日期：2026-12-08 13:45（UTC+8）
+
+- 优化加速器弹窗识别。冷却期间暂停扫描，使用前检查一次。弹窗已经打开时直接接手，否则等使用键发送成功后再检测。
+- 在 1366 × 768 固定画面的本地双开测试中，每个实例每秒完成的关键检测从约 21 次提升到 25 次，双开合计 CPU 占用从 12.98% 降至 12.85%。实际表现随设备和游戏画面而异。
+
+---
+
 ## [0.1.48](https://github.com/wangleiphnh/cmobstool-releases/releases/tag/v0.1.48)
 
 发布日期：2026-12-08 10:11（UTC+8）
