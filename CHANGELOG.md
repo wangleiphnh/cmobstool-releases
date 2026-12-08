@@ -6,6 +6,14 @@
 
 <!-- cmobstool-changelog:start -->
 
+## [0.1.48](https://github.com/wangleiphnh/cmobstool-releases/releases/tag/v0.1.48)
+
+发布日期：2026-12-08 10:11（UTC+8）
+
+测谎优化
+
+---
+
 ## [0.1.47](https://github.com/wangleiphnh/cmobstool-releases/releases/tag/v0.1.47)
 
 发布日期：2026-12-08 01:54（UTC+8）
