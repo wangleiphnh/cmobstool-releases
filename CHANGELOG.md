@@ -6,6 +6,14 @@
 
 <!-- cmobstool-changelog:start -->
 
+## [0.1.51](https://github.com/wangleiphnh/cmobstool-releases/releases/tag/v0.1.51)
+
+发布日期：2026-12-09 12:41（UTC+8）
+
+安全升级。
+
+---
+
 ## [0.1.50](https://github.com/wangleiphnh/cmobstool-releases/releases/tag/v0.1.50)
 
 发布日期：2026-12-08 19:44（UTC+8）
