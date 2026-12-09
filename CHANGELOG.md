@@ -6,6 +6,14 @@
 
 <!-- cmobstool-changelog:start -->
 
+## [0.1.54](https://github.com/wangleiphnh/cmobstool-releases/releases/tag/v0.1.54)
+
+发布日期：2026-12-09 22:59（UTC+8）
+
+- 修复开启软件伪装时，桌面或开始菜单中目标路径异常的快捷方式导致切换失败的问题。此类快捷方式会原样保留。
+
+---
+
 ## [0.1.53](https://github.com/wangleiphnh/cmobstool-releases/releases/tag/v0.1.53)
 
 发布日期：2026-12-09 21:09（UTC+8）
