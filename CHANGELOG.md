@@ -6,6 +6,16 @@
 
 <!-- cmobstool-changelog:start -->
 
+## [0.1.53](https://github.com/wangleiphnh/cmobstool-releases/releases/tag/v0.1.53)
+
+发布日期：2026-12-09 21:09（UTC+8）
+
+- 定位玩家、蘑菇测谎和黑龙房的鼠标移动更平滑，分段限制步距，保留画面时效检查和点击前复核。
+- 「功能检测 → 定位玩家位置」新增「移动到屏幕中间」。使用当前输入通道，无需绑定窗口。
+- 支持按住目标画面上的瞄准图标拖到游戏窗口，松开即可绑定。
+
+---
+
 ## [0.1.52](https://github.com/wangleiphnh/cmobstool-releases/releases/tag/v0.1.52)
 
 发布日期：2026-12-09 13:15（UTC+8）
