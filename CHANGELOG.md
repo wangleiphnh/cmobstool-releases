@@ -6,6 +6,14 @@
 
 <!-- cmobstool-changelog:start -->
 
+## [0.1.57](https://github.com/wangleiphnh/cmobstool-releases/releases/tag/v0.1.57)
+
+发布日期：2026-12-10 22:27（UTC+8）
+
+- 定点攻击中断后恢复时，根据角色当前位置前往最近的已配置传送门；定时巡游回程也使用同一规则。
+
+---
+
 ## [0.1.56](https://github.com/wangleiphnh/cmobstool-releases/releases/tag/v0.1.56)
 
 发布日期：2026-12-10 20:50（UTC+8）
