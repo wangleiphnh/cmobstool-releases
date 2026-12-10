@@ -6,6 +6,15 @@
 
 <!-- cmobstool-changelog:start -->
 
+## [0.1.55](https://github.com/wangleiphnh/cmobstool-releases/releases/tag/v0.1.55)
+
+发布日期：2026-12-10 14:19（UTC+8）
+
+- 修复经验 Buff 图标被灰色进度遮罩覆盖时漏识别、可能重复补按的问题。
+- 将“打怪与捡物”改为“打怪设置”，“自动捡物”改为“巡游设置”，同步多语言和相关说明。
+
+---
+
 ## [0.1.54](https://github.com/wangleiphnh/cmobstool-releases/releases/tag/v0.1.54)
 
 发布日期：2026-12-09 22:59（UTC+8）
