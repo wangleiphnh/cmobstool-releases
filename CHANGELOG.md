@@ -6,6 +6,16 @@
 
 <!-- cmobstool-changelog:start -->
 
+## [0.1.56](https://github.com/wangleiphnh/cmobstool-releases/releases/tag/v0.1.56)
+
+发布日期：2026-12-10 20:50（UTC+8）
+
+- 将经验 Buff 检测匹配阈值调整为 0.80，继续兼容灰色进度遮罩。
+- 经验 Buff 按键松开后等待 1 秒，再点按 Esc；等待期间停止任务会取消后续输入。
+- 定时技能支持调整顺序和填写备注，并优化同冷却技能组的执行与调度。
+
+---
+
 ## [0.1.55](https://github.com/wangleiphnh/cmobstool-releases/releases/tag/v0.1.55)
 
 发布日期：2026-12-10 14:19（UTC+8）
