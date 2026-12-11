@@ -6,6 +6,17 @@
 
 <!-- cmobstool-changelog:start -->
 
+## [0.1.58](https://github.com/wangleiphnh/cmobstool-releases/releases/tag/v0.1.58)
+
+发布日期：2026-12-11 14:19（UTC+8）
+
+- 双机采集卡直连新增「游戏全屏」。勾选后使用整帧游戏画面和鼠标坐标，手动裁剪后可重置回整帧。
+- 改进窗口化游戏区域识别，支持亮色场景打断窗口上沿，以及小地图收起时通过底部状态栏定位。
+- 捡物路线可逐点设置模糊到达、到达后执行的按键组和释放概率。小地图新增两点测量工具。
+- 修复检查更新期间无法查询采集卡设备的问题。
+
+---
+
 ## [0.1.57](https://github.com/wangleiphnh/cmobstool-releases/releases/tag/v0.1.57)
 
 发布日期：2026-12-10 22:27（UTC+8）
