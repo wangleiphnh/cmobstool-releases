@@ -6,6 +6,15 @@
 
 <!-- cmobstool-changelog:start -->
 
+## [0.1.60](https://github.com/wangleiphnh/cmobstool-releases/releases/tag/v0.1.60)
+
+发布日期：2026-12-12 00:34（UTC+8）
+
+- 月光可乐的自动更新迁移至 OSS 下载渠道。
+- 已安装旧版的用户可在应用内更新至 0.1.60。安装完成后，后续版本仍可在应用内检查和下载安装。
+
+---
+
 ## [0.1.59](https://github.com/wangleiphnh/cmobstool-releases/releases/tag/v0.1.59)
 
 发布日期：2026-12-11 21:20（UTC+8）
