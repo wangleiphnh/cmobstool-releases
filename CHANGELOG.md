@@ -6,6 +6,18 @@
 
 <!-- cmobstool-changelog:start -->
 
+## [0.1.59](https://github.com/wangleiphnh/cmobstool-releases/releases/tag/v0.1.59)
+
+发布日期：2026-12-11 21:20（UTC+8）
+
+- 改进 Interception 本机长按：保持 500 毫秒后持续补发按下事件，保留停止、失焦与异常清理保护，改善持续攻击只触发一次的问题。
+- 功能检测新增「长按测试」，使用当前攻击键按住 5 秒、松开 0.5 秒、再按住 5 秒，支持中途停止与清理。
+- 定时技能新增冷却浮动比例，并将方向、释放概率等设置收进每行设置弹窗；普通点按固定保持 100 毫秒。
+- 调整剑豪长按的转向概率，以及普通职业、剑豪定点转向后的随机休息规则。
+- 经验 Buff 补按后不再额外发送 Esc。
+
+---
+
 ## [0.1.58](https://github.com/wangleiphnh/cmobstool-releases/releases/tag/v0.1.58)
 
 发布日期：2026-12-11 14:19（UTC+8）
